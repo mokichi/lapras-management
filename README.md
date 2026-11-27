@@ -12,10 +12,10 @@
 
 ## 必要なもの
 
-- **LAPRAS アカウント & APIキー**
-  - [LAPRAS](https://lapras.com) で APIキー を発行し、環境変数 `LAPRAS_API_KEY` に設定してください。
+- **LAPRAS アカウント**
+  - LAPRAS MCP Server には HTTP（`https://lapras.com/mcp`）で接続します。初回利用時に Claude Code の `/mcp` から LAPRAS にログインして認証してください。
 - **Node.js**
-  - バージョンは [.node-version](./.node-version) を参照してください。
+  - 職務経歴書のプレビュー・PDF化に使用します。バージョンは [.node-version](./.node-version) を参照してください。
 - **Claude Code**
   - インストール方法は [公式ドキュメント](https://docs.anthropic.com/ja/docs/claude-code) を参照してください。
 
